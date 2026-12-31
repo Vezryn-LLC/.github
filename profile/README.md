@@ -1,44 +1,63 @@
-<p align="center">
-  <a href="https://vezryn.com/">
-    <img src="https://raw.githubusercontent.com/Vezryn-LLC/.github/main/profile/assets/vezryn-banner.svg" alt="Vezryn — AI engineering, built around people." width="100%" />
-  </a>
-</p>
+<a href="https://vezryn.com/"><img src="https://raw.githubusercontent.com/Vezryn-LLC/.github/main/profile/assets/long-view-4x1.jpg" width="100%" alt="Vezryn — a single light trail crosses a mountain pass at dawn"></a>
 
-<p align="center">
-  <a href="https://vezryn.com/">Website</a> ·
-  <a href="https://vezryn.com/products/">Products</a> ·
-  <a href="https://www.linkedin.com/company/vezryn/">LinkedIn</a> ·
-  <a href="https://vezryn.com/#contact">Get in touch</a>
-</p>
+## What survives a session?
 
-## Making AI useful
+We’re building tools for AI employees whose work spans many sessions. An employee should be able to resume work on a different machine with the same identity, responsibilities and record of the team’s decisions.
 
-Vezryn is an AI engineering company building tools, software, and systems for people and organizations. We start with the person, the problem, and the intended outcome, then build around the work.
+Suppose an editor withdraws publishing rights overnight. In the morning, the employee should still know the draft, the sources and the deadline. It should no longer be able to publish.
 
-### What we're building
+<a href="https://github.com/Vezryn-LLC/graph-community"><img src="https://raw.githubusercontent.com/Vezryn-LLC/.github/main/profile/assets/graph.jpg" width="100%" alt="Graph Community"></a>
 
-**[Friday](https://vezryn.com/products/)** · In development  
-A personal AI workspace that brings conversations, context, and connected tools together in a customizable desktop environment.
+### From a ready issue to a pull request
 
-**[Wednesday](https://vezryn.com/products/)** · In development  
-An engineering workspace for AI-assisted development, designed to help people direct coding sessions, coordinate tasks, and follow the work in one place.
+[**Graph Community**](https://github.com/Vezryn-LLC/graph-community) is our flagship open-source project. You choose which GitHub repositories to enroll. A native Codex coordinator checks ownership and prerequisites for issues marked `status:ready`, then gives a worker an isolated checkout. You review the changes and tests in GitHub.
 
-**[Graph Community](https://github.com/Vezryn-LLC/graph-community)** · Open source · Apache-2.0
+Community runs headlessly under Apache 2.0. Graph Studio is a separate private interface.
 
-A headless engineering coordinator that turns ready issues in explicitly enrolled GitHub repositories into ordinary pull requests using native Codex workers. Bring your own GitHub access and Codex tools; see the quickstart for requirements and platform limits.
+**Try it locally.** Use Python 3.11+ and Git on Linux or macOS. [Download and verify v0.2.0](https://github.com/Vezryn-LLC/graph-community/blob/main/QUICKSTART.md#acquire-source-and-make-a-fresh-runtime-copy), then run these commands from the package root.
 
-[Explore the source](https://github.com/Vezryn-LLC/graph-community) · [Try the quickstart](https://github.com/Vezryn-LLC/graph-community/blob/main/QUICKSTART.md) · [Graph product & workflow film](https://vezryn.com/products/graph/#film)
+```sh
+cd examples/first-issue
+python3 -B greet.py Ada
+```
 
-Graph Community is the public, headless edition. Vezryn's private Graph features and metrics are separate and are not included. The workflow film uses illustrative interface footage to explain the flow.
+The [example](https://github.com/Vezryn-LLC/graph-community/blob/main/examples/first-issue/README.md) prints `Hello, Ada!` without signing in, calling a model or writing to GitHub.
 
-### How we work
+<details>
+<summary>What changes for a real pull request?</summary>
 
-- **Understand** the person, the problem, and the outcome that matters.
-- **Engineer** the tools and capabilities that fit the work.
-- **Evaluate** in real use, test assumptions, and refine.
+Start from a clean Git checkout. Follow the [native setup](https://github.com/Vezryn-LLC/graph-community/blob/main/QUICKSTART.md#prepare-for-native-work) to authenticate GitHub CLI and Codex, verify worker delegation and confirm trusted lifecycle hooks. Check the [platform limits](https://github.com/Vezryn-LLC/graph-community/blob/main/PLATFORMS.md) before unattended work. The Linux adapter is enabled in v0.2.0. The macOS and Windows adapters are experimental.
 
-Usability, reliability, cost, privacy, security, and adaptability shape the way we build.
+</details>
 
----
+[Quickstart](https://github.com/Vezryn-LLC/graph-community/blob/main/QUICKSTART.md) · [Releases](https://github.com/Vezryn-LLC/graph-community/releases) · [Documentation](https://github.com/Vezryn-LLC/graph-community/blob/main/docs/wiki/Home.md) · [Architecture](https://github.com/Vezryn-LLC/graph-community/blob/main/ARCHITECTURE.md) · [Contribute](https://github.com/Vezryn-LLC/graph-community/blob/main/CONTRIBUTING.md)
 
-**What do you want to accomplish?** [Start a conversation →](https://vezryn.com/#contact)
+<a href="https://github.com/Vezryn-LLC/janus-openclaw-demo"><img src="https://raw.githubusercontent.com/Vezryn-LLC/.github/main/profile/assets/janus.jpg" width="100%" alt="Janus experiment"></a>
+
+### Can you revoke access mid-session?
+
+An OpenClaw agent made a protected request inside an NVIDIA OpenShell sandbox. One synthetic action succeeded. The owner withdrew authority while the sandbox kept running.
+
+```text
+Protected   200 OK
+Owner withdraws authority
+Next        403 Forbidden
+Control     200 OK
+```
+
+**Janus denied the next protected request.** A separate control request still succeeded. OpenShell enforced the sandbox and network policy. Its separate provider detach did not cause the 403.
+
+No protected action committed after withdrawal. The experiment did not establish whether an action already in flight could be canceled.
+
+[**Internal qualification**](https://github.com/Vezryn-LLC/janus-openclaw-demo/blob/main/evidence/canonical-summary.json) · All 30 checks passed using proprietary Janus, OpenClaw and OpenShell.
+
+[**Public reference exercise**](https://github.com/Vezryn-LLC/janus-openclaw-demo) · Run seven lifecycle checks on a separate local example. It runs without Janus, OpenShell or a model. It does not reproduce the internal qualification.
+
+## What our evidence can establish
+
+- [Which permission let this message through?](https://vezryn.com/updates/janus-tracing-a-message-to-its-admission/) — We linked new messages to the decision that admitted them. The original exchange still has a gap.
+- [Twelve hours. Zero assignments.](https://vezryn.com/updates/twelve-hours-zero-assignments/) — We spent nearly twelve hours on recovery. The requested investigation never started.
+- [Building a Local-First Intelligence Control Plane](https://vezryn.com/updates/building-a-local-first-intelligence-control-plane/) — Why a model can be installed and still be ineligible for a job.
+- [Human Intention as the Organizing Principle of Computing](https://vezryn.com/updates/human-intention-as-the-organizing-principle-of-computing/) — How a question stays connected to its sources as a person moves between applications.
+
+[Website](https://vezryn.com/) · [Products](https://vezryn.com/products/) · [Engineering notes](https://vezryn.com/updates/) · [LinkedIn](https://www.linkedin.com/company/vezryn/) · [Contact](https://vezryn.com/#contact)
